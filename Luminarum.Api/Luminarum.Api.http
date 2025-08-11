@@ -1,0 +1,6 @@
+@Luminarum.Api_HostAddress = http://localhost:5145
+
+GET {{Luminarum.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

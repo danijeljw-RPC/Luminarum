@@ -1,0 +1,7 @@
+1. I fixed that namespace issue
+2. this has been fixed, we now use Element enum for ElementalDignities.Element and List<Element>? for .Friendly / .Opposing
+3. Colours is not List<string>?
+4. yesno is ALWAYS a value of the enum - no optional
+5. ZodiacSign is the way ti will stay6 - fixed
+6. OK - where?
+7. show me what you mean?
